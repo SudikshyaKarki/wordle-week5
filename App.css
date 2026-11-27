@@ -1,0 +1,165 @@
+
+* {
+  box-sizing: border-box;
+}
+
+.app {
+  min-height: 100vh;
+  background: #121213;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+.header {
+  border-bottom: 1px solid #3a3a3c;
+  padding-bottom: 15px;
+  margin-bottom: 25px;
+}
+
+.header h1 {
+  font-size: 36px;
+  letter-spacing: 5px;
+  margin-bottom: 5px;
+}
+
+.header p {
+  color: #a0a0a0;
+  font-size: 14px;
+}
+
+.game-board {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  margin: 25px auto 35px;
+}
+
+.row {
+  display: flex;
+  gap: 5px;
+}
+
+.tile {
+  width: 58px;
+  height: 58px;
+  border: 2px solid #3a3a3c;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 26px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.correct {
+  background: #538d4e;
+  border-color: #538d4e;
+}
+
+.present {
+  background: #b59f3b;
+  border-color: #b59f3b;
+}
+
+.absent {
+  background: #3a3a3c;
+  border-color: #3a3a3c;
+}
+
+.keyboard {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: center;
+  margin-top: 35px;
+}
+
+.keyboard-row {
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+}
+
+.key {
+  min-width: 38px;
+  height: 55px;
+  border: none;
+  border-radius: 4px;
+  background: #818384;
+  color: white;
+  font-weight: bold;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.wide-key {
+  min-width: 65px;
+  font-size: 11px;
+}
+
+.key.correct {
+  background: #538d4e;
+}
+
+.key.present {
+  background: #b59f3b;
+}
+
+.key.absent {
+  background: #3a3a3c;
+}
+
+.key:hover {
+  opacity: 0.8;
+}
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.75);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal {
+  background: #272729;
+  padding: 35px;
+  border-radius: 10px;
+  width: 90%;
+  max-width: 350px;
+}
+
+.modal button {
+  background: #538d4e;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+@media (max-width: 480px) {
+  .tile {
+    width: 48px;
+    height: 48px;
+  }
+
+  .key {
+    min-width: 27px;
+    height: 48px;
+    font-size: 11px;
+  }
+
+  .wide-key {
+    min-width: 48px;
+    font-size: 9px;
+  }
+
+  .keyboard-row {
+    gap: 3px;
+  }
+}
